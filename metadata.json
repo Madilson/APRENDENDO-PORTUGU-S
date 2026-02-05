@@ -1,0 +1,7 @@
+{
+  "name": "Cartilha Interativa de Língua Portuguesa",
+  "description": "Uma plataforma educacional gamificada para ensino de Língua Portuguesa, com módulos de alfabetização, ortografia e gramática, integrando IA para feedback personalizado.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
